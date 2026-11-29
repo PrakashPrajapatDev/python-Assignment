@@ -195,11 +195,18 @@ Do not convert the number into a string.
 **Your output:**
 
 ```python 
+def digit(n, t):
+    if n < 10:
+        return n == t
+    if n % 10 == t:
+        return True
+    return digit(n // 10, t)
 
+print(digit(4826, 8))
 
 =>
 
-
+True
 
  ```
 

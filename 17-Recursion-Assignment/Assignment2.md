@@ -20,7 +20,7 @@ Output: `12`\
 ```python 
 index = 1
 add = 0
-def add_num(n):
+def add(n):
     global index
     if n == 0:
         return 0
@@ -30,8 +30,8 @@ def add_num(n):
     else:
         result = 0
     index += 1
-    return result + add_num(n // 10)
-print(add_num(583246))
+    return result + add(n // 10)
+print(add(583246))
 
 =>
 
@@ -53,11 +53,11 @@ Output: `7284`
 **Your output:**
 
 ```python 
-def reverse_text(text):
+def reverse(text):
     if text == "":
         return ""
-    return text[-1] + reverse_text(text[:len(text)-1])
-print(reverse_text("4827"))  
+    return text[-1] + reverse(text[:len(text)-1])
+print(reverse("4827"))  
 
 =>
 
@@ -108,14 +108,14 @@ Output: `2`
 
 ```python 
 count = 0
-def count_char(s, ch):
+def char(s, ch):
     global count
     if len(s) == 0:
         return count
     if s[0] == ch:
         count += 1
-    return count_char(s[1:], ch)
-print(count_char("programming", "m"))
+    return char(s[1:], ch)
+print(char("programming", "m"))
 
 =>
 
@@ -136,7 +136,17 @@ Output: `6`
 
 **Your output:**
 
-```python 
+```python
+def gcd(first, second):
+    if second == 0:
+        return first
+    return gcd(second, first % second)
+
+print(gcd(48, 18))
+
+=>
+
+6
 
  ```
 
@@ -186,7 +196,17 @@ Output: `1101`
 
 **Your output:**
 
-```python 
+```python
+def binary(n):
+    if n < 2:
+        return str(n)
+    return binary(n // 2) + str(n % 2)
+
+print(binary(13))
+
+=>
+
+1101
 
  ```
 
@@ -222,6 +242,18 @@ Output: `2`\
 **Your output:**
 
 ```python 
+def sum(n):
+    if n < 10:
+        return n
+    total = 0
+    for digit in str(n):
+        total += int(digit)
+    return sum(total)
+print(sum(9875))
+
+=>
+
+2
 
  ```
 

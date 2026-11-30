@@ -2817,5 +2817,26 @@
 # final_price = lambda price, discount: price - (price * discount / 100)
 # print(final_price(1000, 10))
 
-price = lambda a, b: a - (a * b / 100)
-print(price(1000, 10))
+# price = lambda a, b: a - (a * b / 100)
+# print(price(1000, 10))
+
+# import math
+# print(math.sqrt(100))
+# print(math.pow(2, 3))
+# print(math.factorial(5))
+# print(math.ceil(4.1))
+# print(math.floor(4.1))
+
+# import random
+# print(random.random())
+
+# import datetime
+# today = datetime.datetime.now()
+# print(today)
+
+# import datetime
+# today = datetime.datetime.now()
+# print(today)
+
+import calendar
+print(calendar.month(2027, 6))

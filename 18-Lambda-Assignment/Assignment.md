@@ -221,8 +221,8 @@ percentage. Return the final price after applying the discount.
 **Your output:**
 
 ```python
-final_price = lambda price, discount: price - (price * discount / 100)
-print(final_price(1000, 10))
+price = lambda a, b: a - (a * b / 100)
+print(price(1000, 10))
 
 =>
 

@@ -1,5 +1,5 @@
-import my_module
+import Dev
 
-print("Main file name:", __name__)
+print("Main file name => ", __name__)
 
-my_module.greet()
+Dev.greet()

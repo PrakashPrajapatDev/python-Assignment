@@ -2838,5 +2838,52 @@
 # today = datetime.datetime.now()
 # print(today)
 
-import calendar
-print(calendar.month(2027, 6))
+# import calendar
+# print(calendar.month(2027, 6))
+
+
+# n = [10, 20, 30]
+# n.append(40)
+# n.insert(1, "banana")
+# n.extend([40, 50])
+# n.remove(10)
+# last_value = n.pop()
+# print(last_value)
+# print(n)
+
+# n = [10, 20, 30, 40]
+# n = n[:1] + n[2:]
+# print(n)  
+
+# n = [30, 10, 20, 10]
+# print(n.count(10))  
+# print(n.index(20))      
+
+# n.sort()
+# print(n)         
+
+# n.reverse()
+# print(n)            
+
+
+# numbers = [10, 20, 30, 40, 50]
+# print(numbers[1:4])
+# print(numbers)  
+
+   
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+result = []
+
+for i in range(3):
+    row = []
+    for j in range(3):
+        row.append(matrix[j][i])
+    result.append(row)
+
+for row in result:
+    print(row)

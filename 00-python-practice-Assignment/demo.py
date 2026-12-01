@@ -2871,19 +2871,16 @@
 # print(numbers)  
 
    
-matrix = [
-    [1, 2, 3],
-    [4, 5, 6],
-    [7, 8, 9]
-]
-
-result = []
-
-for i in range(3):
-    row = []
-    for j in range(3):
-        row.append(matrix[j][i])
-    result.append(row)
-
-for row in result:
-    print(row)
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6],
+#     [7, 8, 9]
+# ]
+# result = []
+# for i in range(3):
+#     row = []
+#     for j in range(3):
+#         row.append(matrix[j][i])
+#     result.append(row)
+# for row in result:
+#     print(row)

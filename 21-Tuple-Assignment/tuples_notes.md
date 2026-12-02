@@ -613,10 +613,10 @@ Tuples are immutable, so their elements cannot be changed after creation.
 ```python 
 m = ("Prakash Dev", 18, 95)
 name, age, marks = m
-
 print(name)
 print(age)
 print(marks)
+
 =>
 
 Prakash Dev

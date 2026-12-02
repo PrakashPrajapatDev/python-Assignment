@@ -16,6 +16,21 @@ First: 12
 Last: 25
 ```
 
+**Your output:**
+
+```python 
+n = [12,7,19,4,25]
+print(n[0])
+print(n[4])
+
+=>
+
+12
+25
+
+ ```
+
+
 ## 2. Find an Item by Position
 
 **Problem statement:** Given a list of colors and a position, print the color at that position. Positions start at 0.
@@ -32,6 +47,19 @@ red blue green yellow
 green
 ```
 
+**Your output:**
+
+```python 
+color = ["red","blue","green","yellow"]
+print(color[2])
+
+=>
+
+green
+
+ ```
+
+
 ## 3. Access from the End
 
 **Problem statement:** Given a list of foods, print the second item from the end using a negative index.
@@ -46,6 +74,19 @@ bread rice pasta soup salad
 ```text
 soup
 ```
+
+**Your output:**
+
+```python 
+food = ["bread","rice","pasta","soup","salad"]
+print(food[-2])
+
+=>
+
+soup
+
+ ```
+
 
 ## 4. Update a List Item
 
@@ -64,6 +105,20 @@ soup
 [60, 85, 80, 90]
 ```
 
+**Your output:**
+
+```python 
+n = [60,75,80,90]
+n[1] = 85
+print(n)
+
+=>
+
+[60, 85, 80, 90]
+
+ ```
+
+
 ## 5. Get the First Three Items
 
 **Problem statement:** Given a list of numbers, use slicing to print its first three items.
@@ -78,6 +133,20 @@ soup
 ```text
 [3, 6, 9]
 ```
+
+**Your output:**
+
+```python 
+
+numbers = [3,6,9,12,15,18]
+print(numbers[:3])
+
+=>
+
+[3, 6, 9]
+
+ ```
+
 
 ## 6. Get Items from the Middle to the End
 
@@ -94,6 +163,19 @@ a b c d e
 ['c', 'd', 'e']
 ```
 
+**Your output:**
+
+```python 
+chr = ["a","b","c","d","e"]
+print(chr[2:])
+
+=>
+
+['c', 'd', 'e']
+
+ ```
+
+
 ## 7. Pick Every Second Number
 
 **Problem statement:** Given a list of numbers, use slicing with a step to print every second item, starting with the first.
@@ -108,6 +190,19 @@ a b c d e
 ```text
 [2, 6, 10, 14]
 ```
+
+**Your output:**
+
+```python 
+numbers = [2,4,6,8,10,12,14]
+print(numbers[::2])
+
+=>
+
+[2, 6, 10, 14]
+
+ ```
+
 
 ## 8. Reverse a List with Slicing
 
@@ -124,6 +219,19 @@ p y t h o
 ['o', 'h', 't', 'y', 'p']
 ```
 
+**Your output:**
+
+```python 
+lest = ["p","y","t","h","o","n"]
+print(lest[::-1])
+
+=>
+
+['n', 'o', 'h', 't', 'y', 'p']
+
+ ```
+
+
 ## 9. Add a New Item
 
 **Problem statement:** Given a list of numbers and one more number, add the new number to the end with `append()` and print the list.
@@ -139,6 +247,20 @@ p y t h o
 ```text
 [5, 10, 15, 20]
 ```
+
+**Your output:**
+
+```python 
+numbers = [5,10,15]
+numbers.append(20)
+print(numbers)
+
+=>
+
+[5, 10, 15, 20]
+
+ ```
+
 
 ## 10. Add Several Items
 
@@ -157,6 +279,20 @@ p y t h o
 [1, 2, 3, 4, 5]
 ```
 
+**Your output:**
+
+```python 
+numbers = [1,2,3]
+numbers.extend([4,5])
+print(numbers)
+
+=>
+
+[1, 2, 3, 4, 5]
+
+ ```
+
+
 ## 11. Count a Value
 
 **Problem statement:** Given a list of numbers and a target number, use `count()` to print how many times the target appears.
@@ -173,6 +309,19 @@ p y t h o
 3
 ```
 
+**Your output:**
+
+```python 
+numbers = [4, 2, 4, 7, 4, 9]
+print(numbers.count(4))
+
+=>
+
+3
+
+ ```
+
+
 ## 12. Sort Numbers
 
 **Problem statement:** Given a list of numbers, use the `sort()` method to arrange them from smallest to largest.
@@ -187,6 +336,20 @@ p y t h o
 ```text
 [1, 3, 6, 8, 10]
 ```
+
+**Your output:**
+
+```python 
+numbers = [8, 3, 10, 1, 6]
+numbers.sort()
+print(numbers)
+
+=>
+
+[1, 3, 6, 8, 10]
+
+ ```
+
 
 ## 13. Read a Nested List
 
@@ -204,6 +367,19 @@ p y t h o
 21
 ```
 
+**Your output:**
+
+```python 
+numbers = [[2,3],[11,12,13],[21,22,23]]
+print(numbers[2][0])
+
+=>
+
+21
+
+ ```
+
+
 ## 14. Sum Each Matrix Row
 
 **Problem statement:** Given a 2 × 3 matrix, print the sum of each row on a separate line.
@@ -220,6 +396,24 @@ p y t h o
 6
 15
 ```
+
+**Your output:**
+
+```python 
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6]
+]
+for row in matrix:
+    print(sum(row))
+
+=>
+
+6
+15
+
+ ```
+
 
 ## 15. Add Two Matrices
 
@@ -239,3 +433,29 @@ p y t h o
 6 8
 10 12
 ```
+
+**Your output:**
+
+```python 
+a = [
+    [1, 2],
+    [3, 4]
+]
+
+b = [
+    [5, 6],
+    [7, 8]
+]
+
+for i in range(2):
+    for j in range(2):
+        print(a[i][j] + b[i][j], end=" ")
+    print()
+
+=>
+
+6 8 
+10 12 
+
+ ```
+

@@ -403,11 +403,12 @@ Use a list when you need to add, remove, or update elements.
 **Your output:**
 
 ```python 
-
+n = (1,2,3,4,5)
+print(n)
 
 =>
 
-
+(1, 2, 3, 4, 5)
 
  ```
 
@@ -417,11 +418,16 @@ Use a list when you need to add, remove, or update elements.
     **Your output:**
 
 ```python 
-
+my = ("Name => Prakash Dev","Age => 18","City => Nagaur")
+print(my[0])
+print(my[1])
+print(my[2])
 
 =>
 
-
+Name => Prakash Dev
+Age => 18
+City => Nagaur
 
  ```
 
@@ -431,11 +437,16 @@ Use a list when you need to add, remove, or update elements.
     **Your output:**
 
 ```python 
-
+Fro = ("Apple","Banana","Mango","Papaya","Orange","Sapodilla")
+print(Fro[0])
+print(Fro[3])
+print(Fro[5])
 
 =>
 
-
+Apple
+Papaya
+Sapodilla
 
  ```
 
@@ -445,11 +456,12 @@ Use a list when you need to add, remove, or update elements.
     **Your output:**
 
 ```python 
-
+n = (1,2,3,4,5,6,7,8,9,10)
+print(n[2:7])
 
 =>
 
-
+(3, 4, 5, 6, 7)
 
  ```
 
@@ -458,11 +470,12 @@ Use a list when you need to add, remove, or update elements.
 **Your output:**
 
 ```python 
-
+n = (1,2,3,4,5,6,7,8,9,10)
+print(n[::-1])
 
 =>
 
-
+(10,9,8,7,6,5,4,3,2,1)
 
  ```
 
@@ -471,11 +484,15 @@ Use a list when you need to add, remove, or update elements.
 **Your output:**
 
 ```python 
+n1 = (10, 20)
+n2 = (30, 40)
 
+result = n1 + n2
+print(result)
 
 =>
 
-
+(10, 20, 30, 40)
 
  ```
 
@@ -484,11 +501,13 @@ Use a list when you need to add, remove, or update elements.
 **Your output:**
 
 ```python 
-
+numbers = (10, 20)
+result = numbers * 3
+print(result)
 
 =>
 
-
+(10, 20, 10, 20, 10, 20)
 
  ```
 
@@ -497,11 +516,12 @@ Use a list when you need to add, remove, or update elements.
 **Your output:**
 
 ```python 
-
+n = (10,20,30,40,)
+print("banana" in n)     
 
 =>
 
-
+False
 
  ```
 
@@ -510,11 +530,12 @@ Use a list when you need to add, remove, or update elements.
 **Your output:**
 
 ```python 
-
+numbers = (10,20,30,10,40,50,10)
+print(numbers.count(10))
 
 =>
 
-
+3
 
  ```
 
@@ -523,11 +544,16 @@ Use a list when you need to add, remove, or update elements.
 **Your output:**
 
 ```python 
-
+n = (12, 7, 19, 4, 25)
+print(min(n))
+print(max(n))
+print(sum(n))
 
 =>
 
-
+4
+25
+67
 
  ```
 
@@ -536,11 +562,16 @@ Use a list when you need to add, remove, or update elements.
 **Your output:**
 
 ```python 
-
+Mix = ("apple", "1", "cherry","2")
+for Mix in Mix:
+    print(Mix)
 
 =>
 
-
+apple
+1
+cherry
+2
 
  ```
 
@@ -549,11 +580,12 @@ Use a list when you need to add, remove, or update elements.
 **Your output:**
 
 ```python 
-
+A = (10,)
+print(type(A))
 
 =>
 
-
+<class 'tuple'>
 
  ```
 
@@ -563,11 +595,13 @@ Use a list when you need to add, remove, or update elements.
     **Your output:**
 
 ```python 
-
+n = (10, 20, 30)
+n[0] = 100
+print(n)
 
 =>
 
-
+Tuples are immutable, so their elements cannot be changed after creation.
 
  ```
 
@@ -577,11 +611,17 @@ Use a list when you need to add, remove, or update elements.
     **Your output:**
 
 ```python 
+m = ("Prakash Dev", 18, 95)
+name, age, marks = m
 
-
+print(name)
+print(age)
+print(marks)
 =>
 
-
+Prakash Dev
+18
+95
 
  ```
 
@@ -590,14 +630,19 @@ Use a list when you need to add, remove, or update elements.
 **Your output:**
 
 ```python 
-
+a = 10
+b = 20
+print("Before => ", a, b)
+a, b = b, a
+print("After => ", a, b)
 
 =>
 
-
+Before => 10 20
+After => 20 10
 
  ```
- 
+
 
 ------------------------------------------------------------------------
 

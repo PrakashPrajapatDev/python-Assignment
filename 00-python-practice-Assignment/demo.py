@@ -2904,20 +2904,20 @@
 
 
 
-a = [
-    [1, 2],
-    [3, 4]
-]
+# a = [
+#     [1, 2],
+#     [3, 4]
+# ]
 
-b = [
-    [5, 6],
-    [7, 8]
-]
+# b = [
+#     [5, 6],
+#     [7, 8]
+# ]
 
-for i in range(2):
-    for j in range(2):
-        print(a[i][j] + b[i][j], end=" ")
-    print()
+# for i in range(2):
+#     for j in range(2):
+#         print(a[i][j] + b[i][j], end=" ")
+#     print()
 
 
 
@@ -2935,4 +2935,6 @@ for i in range(2):
 # print("Total => ", total)
 
 
-
+n = (10, 20, 30)
+n[0] = 100
+print(n)

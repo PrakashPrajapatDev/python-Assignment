@@ -370,6 +370,7 @@ print(numbers)
 **Your output:**
 
 ```python 
+
 numbers = [[2,3],[11,12,13],[21,22,23]]
 print(numbers[2][0])
 

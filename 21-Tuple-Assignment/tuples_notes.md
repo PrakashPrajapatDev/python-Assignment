@@ -399,25 +399,205 @@ Use a list when you need to add, remove, or update elements.
 ## 9. Practice Questions
 
 1.  Create a tuple containing five numbers and print it.
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 2.  Create a tuple containing your name, age, and city. Print each value
     using indexing.
+
+    **Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 3.  Create a tuple of six fruits. Print the first, third, and last
     elements.
+
+    **Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 4.  Create a tuple of numbers from 1 to 10. Print the elements from
     index 2 to index 6 using slicing.
+
+    **Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 5.  Reverse a tuple using slicing.
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 6.  Join two tuples using the `+` operator.
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 7.  Repeat a tuple three times using the `*` operator.
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 8.  Check whether the number `50` exists in a given tuple.
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 9.  Count how many times the number `10` appears in a tuple.
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 10. Find the smallest, largest, and total of all numbers in a tuple.
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 11. Use a `for` loop to print every element of a tuple.
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 12. Create a tuple with one element and check its data type.
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 13. Try to change an element in a tuple. Observe the error and explain
     why it occurs.
+
+    **Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 14. Unpack a tuple containing a person's name, age, and marks into three
     variables.
+
+    **Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 15. Swap two variables using tuple unpacking.
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+ 
 
 ------------------------------------------------------------------------
 

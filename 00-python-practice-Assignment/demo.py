@@ -2893,27 +2893,46 @@
 #         print(matrix[i][j], end=" ")
 #     print()
 
-# a = [
+
+
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6]
+# ]
+# for row in matrix:
+#     print(sum(row))
+
+
+
+a = [
+    [1, 2],
+    [3, 4]
+]
+
+b = [
+    [5, 6],
+    [7, 8]
+]
+
+for i in range(2):
+    for j in range(2):
+        print(a[i][j] + b[i][j], end=" ")
+    print()
+
+
+
+# matrix = [
 #     [1, 2],
 #     [3, 4]
 # ]
 
-# b = [
-#     [5, 6],
-#     [7, 8]
-# ]
+# total = 0
 
-# for i in range(2):
-#     for j in range(2):
-#         print(a[i][j] + b[i][j], end=" ")
-#     print()
+# for i in range(len(matrix)):
+#     for j in range(len(matrix[i])):
+#         total += matrix[i][j]
 
-matrix = [
-    [1, 2, 3],
-    [4, 5, 6]
-]
-for row in matrix:
-    print(sum(row))
+# print("Total => ", total)
 
 
-    
+

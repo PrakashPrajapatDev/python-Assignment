@@ -840,24 +840,292 @@ print(result)
 
 ## Practice Questions
 
+
 1.  Create a list of five numbers and print the first and last elements.
+
+**Your output:**
+
+```python 
+numbers = [10, 20, 30, 40, 50]
+print("First:", numbers[0])
+print("Last:", numbers[-1])
+
+=>
+ 
+10
+50
+
+ ```
+
 2.  Create a list of five names. Update the second name.
+
+**Your output:**
+
+```python 
+names = ["Aarav", "Diya", "Kabir", "Neha", "Riya"]
+names[1] = "Mira"
+print(names)
+
+=>
+ 
+ Mira
+
+ ```
+
 3.  Traverse a list of numbers using a `for` loop and print each number.
+
+**Your output:**
+
+```python 
+numbers = [10, 20, 30, 40, 50]
+for number in numbers:
+    print(number)
+
+=>
+ 
+10
+20
+30
+40
+50
+
+ ```
+
 4.  Add an element using `append()`, `insert()`, and `extend()`. Observe
     the difference.
+
+    **Your output:**
+
+```python 
+items = [1, 2, 3]
+
+items.append(4)
+print(items)  
+
+items.insert(1, 10)
+print(items)  
+
+items.extend([5, 6])
+print(items)  
+
+
+=>
+ 
+[1, 2, 3, 4]
+[1, 10, 2, 3, 4]
+[1, 10, 2, 3, 4, 5, 6]
+
+ ```
+
 5.  Remove an element using `remove()` and `pop()`.
+
+**Your output:**
+
+```python 
+items = [10, 20, 30, 40]
+items.remove(20)
+print(items)
+
+removed_item = items.pop()
+print(removed_item)
+print(items)
+
+=>
+ 
+ [10, 30, 40]
+40
+[10, 30]
+
+ ```
+
 6.  Check whether a given value exists in a list using `in`.
+
+**Your output:**
+
+```python 
+numbers = [10, 20, 30, 40]
+print(20 in numbers)
+print(25 in numbers)
+
+=>
+ 
+True
+False
+
+ ```
+
 7.  Find the length of a list without manually counting its elements.
+
+**Your output:**
+
+```python 
+numbers = [10, 20, 30, 40, 50]
+print(len(numbers))
+
+=>
+ 
+ 5
+
+ ```
+
 8.  Given a list of ten numbers, print the first five elements using
     slicing.
+
+    **Your output:**
+
+```python 
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+print(numbers[:5])
+
+=>
+ 
+[1, 2, 3, 4, 5]
+
+ ```
+
 9.  Given a list, print every second element using slicing.
+
+**Your output:**
+
+```python 
+numbers = [1, 2, 3, 4, 5, 6, 7, 8]
+print(numbers[::2])
+
+=>
+ 
+[1, 3, 5, 7]
+
+ ```
+
 10. Reverse a list using slicing without changing the original list.
+
+**Your output:**
+
+```python 
+numbers = [1, 2, 3, 4, 5]
+reversed_numbers = numbers[::-1]
+print(numbers)  
+print(reversed_numbers)
+
+=>
+ 
+[1, 2, 3, 4, 5]
+[5, 4, 3, 2, 1]
+
+ ```
+
 11. Create a nested list containing three rows of three numbers. Print
     the middle element.
+
+    **Your output:**
+
+```python 
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+print(matrix[1][1])
+
+=>
+ 
+5
+
+ ```
+
 12. Traverse a 2D list using nested loops and print it in row-and-column
     format.
+
+    **Your output:**
+
+```python 
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+for row in matrix:
+    for value in row:
+        print(value, end=" ")
+    print()
+
+=>
+ 
+1 2 3 
+4 5 6 
+7 8 9 
+
+ ```
+
 13. Create a 2 × 2 matrix and calculate the sum of all its elements.
+
+**Your output:**
+
+```python 
+matrix = [
+    [1, 2],
+    [3, 4]
+]
+
+total = 0
+for i in range(len(matrix)):
+    for j in range(len(matrix[i])):
+        total += matrix[i][j]
+print("Total => ", total)
+
+=>
+ 
+Total => 10
+
+ ```
+
 14. Create two 2 × 2 matrices and add them using nested loops.
 
+**Your output:**
+
+```python 
+a = [
+    [1, 2],
+    [3, 4]
+]
+
+b = [
+    [5, 6],
+    [7, 8]
+]
+
+for i in range(2):
+    for j in range(2):
+        print(a[i][j] + b[i][j], end=" ")
+    print()
+
+
+=>
+ 
+6 8 
+10 12 
+
+ ```
+
+
 ------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 

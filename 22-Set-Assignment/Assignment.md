@@ -8,10 +8,12 @@
 **Your output:**
 
 ```python 
+n = {4,2,4,7}
+print(n)
 
 =>
 
-
+{2, 4, 7}
 
  ```
 
@@ -28,10 +30,12 @@
 **Your output:**
 
 ```python 
+n = {1,3,5,7}
+print(5 in n) 
 
 =>
 
-
+True
 
  ```
 
@@ -48,10 +52,13 @@
 **Your output:**
 
 ```python 
+n = {2,4,6}
+n.add(8)
+print(n) 
 
 =>
 
-
+{8, 2, 4, 6}
 
  ```
 
@@ -68,10 +75,13 @@
 **Your output:**
 
 ```python 
+n = {10,20,30,40}
+n.remove(20)
+print(n) 
 
 =>
 
-
+{40, 10, 30}
 
  ```
 
@@ -84,10 +94,12 @@
 **Your output:**
 
 ```python 
+n = {"red","blue","red","green","blue"}
+print(len(n))
 
 =>
 
-
+ 3
 
  ```
 
@@ -104,10 +116,13 @@
 **Your output:**
 
 ```python 
+a = {1,2,3}
+b = {3,4,5}
+print(a | b)
 
 =>
 
-
+{1, 2, 3, 4, 5}
 
  ```
 
@@ -124,10 +139,13 @@
 **Your output:**
 
 ```python 
+a = {2,4,6,8}
+b = {1,2,3,4}
+print(a & b)
 
 =>
 
-
+{2, 4}
 
  ```
 
@@ -144,10 +162,13 @@
 **Your output:**
 
 ```python 
+a = {1,2,3,4}
+b = {3,4,5}
+print(a - b)
 
 =>
 
-
+{1, 2}
 
  ```
 
@@ -164,10 +185,13 @@
 **Your output:**
 
 ```python 
+a = {1,2,3,4}
+b = {3,4,5,6}
+print(a ^ b)
 
 =>
 
-
+{1, 2, 5, 6}
 
  ```
 
@@ -184,10 +208,14 @@
 **Your output:**
 
 ```python 
+a = {5,10,15,20}
+a.discard(10)
+a.discard(25)
+print(a)
 
 =>
 
-
+{5, 15, 20}
 
  ```
 
@@ -204,10 +232,13 @@
 **Your output:**
 
 ```python 
+a = {101,102,103,104,105}
+b = {103,104,105,106}
+print(len(a & b))
 
 =>
 
-
+3
 
  ```
 
@@ -228,10 +259,15 @@
 **Your output:**
 
 ```python 
+a = {1, 2, 3, 4}
+b = {3, 4, 5, 6}
+print(a - b)
+print(b - a)
 
 =>
 
-
+{1, 2}
+{5, 6}
 
  ```
 
@@ -248,10 +284,13 @@ Ben Cara Dev Eli
 **Your output:**
 
 ```python 
+group1 = {"Asha", "Ben", "Dev"}
+group2 = {"Ben", "Cara", "Dev", "Eli"}
+print(len(group1 | group2))
 
 =>
 
-
+5
 
  ```
 
@@ -268,10 +307,13 @@ Python Git HTML
 **Your output:**
 
 ```python 
+a = {"Python", "SQL", "Git"}
+b = {"Python", "Git", "HTML"}
+print(a - b)
 
 =>
 
-
+{'SQL'}
 
  ```
 
@@ -290,9 +332,8 @@ Python Git HTML
 
 ```python 
 
+
 =>
 
 
-
  ```
- 

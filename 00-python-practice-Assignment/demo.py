@@ -2963,6 +2963,6 @@
 # n.remove(10)  
 # print(n)
 
-n = {10, 20, 30, 40}
-n.update([0,1])
-print(n)
+a = {1,2,3}
+b = {3,4,5}
+print(a | b)

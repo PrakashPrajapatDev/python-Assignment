@@ -419,6 +419,26 @@ matrix = [
 for row in matrix:
     print(sum(row))
 
+
+row = int(input("Enter Your Row => "))
+col = int(input("Enter Your Col => "))
+matrix = []
+for i in range(row):
+    lest = []
+    for j in range(col):
+        El = int(input("Enter Your EL => "))
+        lest.append(El)
+    matrix.append(lest)
+for i in range(row):
+    for j in range(col):
+        print(matrix[i][j], end=" ")
+    print()
+for i in range(row):
+    row_sum = 0
+    for j in range(col):
+        row_sum = row_sum + matrix[i][j]
+    print("Row", i + 1, "ka sum => ", row_sum)
+
 =>
 
 6

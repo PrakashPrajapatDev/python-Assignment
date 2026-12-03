@@ -5,6 +5,17 @@
 **Input:** `4 2 4 7`
 **Output:** `{2, 4, 7}` (any order)
 
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+
+
 ## Problem 2 — Basic
 **Problem Statement:** Given a set and a value, print `True` if the value is in the set; otherwise print `False`.
 **Input:**
@@ -13,6 +24,17 @@
 5
 ```
 **Output:** `True`
+
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+
 
 ## Problem 3 — Basic
 **Problem Statement:** Given a set and a value, add the value to the set and print the resulting set.
@@ -23,6 +45,17 @@
 ```
 **Output:** `{2, 4, 6, 8}` (any order)
 
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+
+
 ## Problem 4 — Basic
 **Problem Statement:** Given a set and a value, remove the value if it is present. Print the resulting set. The value is guaranteed to be present.
 **Input:**
@@ -32,10 +65,32 @@
 ```
 **Output:** `{10, 30, 40}` (any order)
 
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+
+
 ## Problem 5 — Basic
 **Problem Statement:** Given a set, print the number of unique values in it.
 **Input:** `red blue red green blue`
 **Output:** `3`
+
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+
 
 ## Problem 6 — Intermediate
 **Problem Statement:** Given two sets, print their union: all values that appear in either set.
@@ -46,6 +101,17 @@
 ```
 **Output:** `{1, 2, 3, 4, 5}` (any order)
 
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+
+
 ## Problem 7 — Intermediate
 **Problem Statement:** Given two sets, print their intersection: values that appear in both sets.
 **Input:**
@@ -54,6 +120,17 @@
 1 2 3 4
 ```
 **Output:** `{2, 4}` (any order)
+
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+
 
 ## Problem 8 — Intermediate
 **Problem Statement:** Given two sets, print the difference of the first set minus the second set.
@@ -64,6 +141,17 @@
 ```
 **Output:** `{1, 2}` (any order)
 
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+
+
 ## Problem 9 — Intermediate
 **Problem Statement:** Given two sets, print their symmetric difference: values that appear in exactly one of the sets.
 **Input:**
@@ -72,6 +160,17 @@
 3 4 5 6
 ```
 **Output:** `{1, 2, 5, 6}` (any order)
+
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+
 
 ## Problem 10 — Intermediate
 **Problem Statement:** Given a set and a list of values to remove, discard each value if present. Print the remaining set. Missing values must not cause an error.
@@ -82,6 +181,17 @@
 ```
 **Output:** `{5, 15, 20}` (any order)
 
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+
+
 ## Problem 11 — Hard
 **Problem Statement:** Given two sets of student IDs, print the number of IDs that are in both sets.
 **Input:**
@@ -90,6 +200,17 @@
 103 104 105 106
 ```
 **Output:** `3`
+
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+
 
 ## Problem 12 — Hard
 **Problem Statement:** Given two sets, print the values that are in the first set but not the second, followed by the values in the second set but not the first. Print each set on its own line.
@@ -104,6 +225,17 @@
 {5, 6} (any order)
 ```
 
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+
+
 ## Problem 13 — Hard
 **Problem Statement:** Given two groups of participants, print the number of unique participants who appear in either group.
 **Input:**
@@ -112,6 +244,17 @@ Asha Ben Dev
 Ben Cara Dev Eli
 ```
 **Output:** `5`
+
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+
 
 ## Problem 14 — Hard
 **Problem Statement:** Given a set of required skills and a set of a candidate's skills, print the missing required skills. Print an empty set if none are missing.
@@ -122,6 +265,17 @@ Python Git HTML
 ```
 **Output:** `{'SQL'}`
 
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+
+
 ## Problem 15 — Hard
 **Problem Statement:** Given three sets, print the values that appear in exactly two of the sets. Each input set contains unique values.
 **Input:**
@@ -131,3 +285,14 @@ Python Git HTML
 3 4 6
 ```
 **Output:** `{2, 4}` (any order)
+
+**Your output:**
+
+```python 
+
+=>
+
+
+
+ ```
+ 

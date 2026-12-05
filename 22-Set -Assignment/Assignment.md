@@ -331,9 +331,15 @@ print(a - b)
 **Your output:**
 
 ```python 
-
+a = {1, 2, 3, 4}
+b = {2, 3, 5}
+c = {3, 4, 6}
+result = (a & b) | (b & c) | (a & c)
+result = result - (a & b & c)
+print(result)
 
 =>
 
+{2, 4}
 
  ```

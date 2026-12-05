@@ -2963,6 +2963,9 @@
 # n.remove(10)  
 # print(n)
 
-a = {1,2,3}
-b = {3,4,5}
-print(a | b)
+a = {1, 2, 3, 4}
+b = {2, 3, 5}
+c = {3, 4, 6}
+result = (a & b) | (b & c) | (a & c)
+result = result - (a & b & c)
+print(result)

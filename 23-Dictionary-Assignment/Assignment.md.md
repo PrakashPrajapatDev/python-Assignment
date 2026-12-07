@@ -15,11 +15,12 @@ age: 19
 **Your output:**
 
 ```python 
-
+name = dict(name="Prakash", age=18)
+print(name)
 
 =>
 
- 
+{'name': 'Prakash', 'age': 18}
 
  ```
 
@@ -39,11 +40,13 @@ Pune
 **Your output:**
 
 ```python 
+name = dict(name="Prakash", city="Pune")
+print(name["city"])
 
 
 =>
 
- 
+Pune
 
  ```
 
@@ -63,11 +66,13 @@ price = 15
 **Your output:**
 
 ```python 
-
+pr = dict(item="Pen", price="10")
+pr["price"] = 15
+print(pr)
 
 =>
 
- 
+{'item': 'Pen', 'price': 15}
 
  ```
 
@@ -87,11 +92,14 @@ course: Python
 **Your output:**
 
 ```python 
+cu = dict(name="Mina")
+cu["course"] = "python"
+print(cu)
 
 
 =>
 
- 
+{'name': 'Mina', 'course': 'python'}
 
  ```
 
@@ -111,11 +119,13 @@ green
 **Your output:**
 
 ```python 
-
+co = dict(red="#f00", green="#0f0", blue="#00f")
+co.pop("green")
+print(co)
 
 =>
 
- 
+{'red': '#f00', 'blue': '#00f'}
 
  ```
 
@@ -136,11 +146,19 @@ English 88
 **Your output:**
 
 ```python 
-
+su = {
+    "Math": 95,
+    "Science": 85,
+    "English": 88
+}
+for key, value in su.items():
+    print(key, value)
 
 =>
 
- 
+Math 95
+Science 85
+English 88
 
  ```
 

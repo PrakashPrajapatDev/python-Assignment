@@ -2963,11 +2963,25 @@
 # n.remove(10)  
 # print(n)
 
-a = {1, 2, 3, 4}
-b = {2, 3, 5}
-c = {3, 4, 6}
-result = (a & b) | (b & c) | (a & c)
-result = result - (a & b & c)
-print(result)
+# a = {1, 2, 3, 4}
+# b = {2, 3, 5}
+# c = {3, 4, 6}
+# result = (a & b) | (b & c) | (a & c)
+# result = result - (a & b & c)
+# print(result)
 
+# name = dict(name="Prakash", city="Pune")
+# print(name["city"])
+
+# pr = dict(item="Pen", price="10")
+# pr["price"] = 15
+# print(pr)
+
+# cu = dict(name="Mina")
+# cu["course"] = "python"
+# print(cu)
+
+# co = dict(red="#f00", green="#0f0", blue="#00f")
+# co.pop("green")
+# print(co)
 

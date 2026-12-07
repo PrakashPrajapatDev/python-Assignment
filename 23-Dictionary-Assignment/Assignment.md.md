@@ -12,6 +12,18 @@ age: 19
 {'name': 'Asha', 'age': 19}
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```
+
+
 ## Problem 2 — Easy
 **Problem Statement:** Given a dictionary and a key, print the value for that key.
 **Input:**
@@ -23,6 +35,18 @@ city
 ```text
 Pune
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```
+
 
 ## Problem 3 — Easy
 **Problem Statement:** Given a dictionary of a product and its price, update the price and print the dictionary.
@@ -36,6 +60,18 @@ price = 15
 {'item': 'pen', 'price': 15}
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```
+
+
 ## Problem 4 — Easy
 **Problem Statement:** Given a dictionary and a new key-value pair, add the pair and print the dictionary.
 **Input:**
@@ -48,6 +84,18 @@ course: Python
 {'name': 'Mina', 'course': 'Python'}
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```
+
+
 ## Problem 5 — Easy
 **Problem Statement:** Given a dictionary and a key, remove that key and its value. Print the updated dictionary. The key is guaranteed to exist.
 **Input:**
@@ -59,6 +107,18 @@ green
 ```text
 {'red': '#f00', 'blue': '#00f'}
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```
+
 
 ## Problem 6 — Moderate
 **Problem Statement:** Given a dictionary of subject marks, print each subject and mark on a separate line in the input order.
@@ -73,6 +133,18 @@ Science 85
 English 88
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```
+
+
 ## Problem 7 — Moderate
 **Problem Statement:** Given a dictionary and a key that may be missing, print its value. If the key is missing, print `Unknown`.
 **Input:**
@@ -85,6 +157,18 @@ city
 Unknown
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```
+
+
 ## Problem 8 — Moderate
 **Problem Statement:** Given a dictionary of item names and prices, print the total price of all items.
 **Input:**
@@ -95,6 +179,18 @@ Unknown
 ```text
 635
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```
+
 
 ## Problem 9 — Moderate
 **Problem Statement:** Given two dictionaries, combine them and print the result. If a key appears in both, use the value from the second dictionary.
@@ -108,6 +204,18 @@ Unknown
 {'a': 1, 'b': 5, 'c': 3}
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```
+
+
 ## Problem 10 — Moderate
 **Problem Statement:** Given a list of words, count how many times each word appears. Print the word-count dictionary.
 **Input:**
@@ -119,6 +227,18 @@ apple pear apple mango pear apple
 {'apple': 3, 'pear': 2, 'mango': 1}
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```
+
+
 ## Problem 11 — Hard
 **Problem Statement:** Given a dictionary of students and their marks, print the name and marks of the student with the highest marks. The highest score is unique.
 **Input:**
@@ -129,6 +249,18 @@ apple pear apple mango pear apple
 ```text
 Ravi 95
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```
+
 
 ## Problem 12 — Hard
 **Problem Statement:** Given a dictionary of students with nested dictionaries of subject marks, print the named student's mark in the requested subject.
@@ -143,6 +275,18 @@ Science
 92
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```
+
+
 ## Problem 13 — Hard
 **Problem Statement:** Given a dictionary mapping names to unique ID numbers, create and print a new dictionary mapping each ID number to its name.
 **Input:**
@@ -153,6 +297,18 @@ Science
 ```text
 {101: 'Asha', 102: 'Ravi', 103: 'Mina'}
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```
+
 
 ## Problem 14 — Hard
 **Problem Statement:** Given a dictionary of products and prices, print the names of all products whose price is at least the given minimum. Print the names in alphabetical order, one per line.
@@ -167,6 +323,18 @@ coffee
 juice
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```
+
+
 ## Problem 15 — Hard
 **Problem Statement:** Given a dictionary of departments and employee lists, print each employee with their department. Print one `employee: department` pair per line, sorting lines alphabetically by employee name.
 **Input:**
@@ -179,3 +347,14 @@ Asha: Sales
 Mina: Tech
 Ravi: Sales, Tech
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+ 
+
+ ```

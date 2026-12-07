@@ -2969,3 +2969,5 @@ c = {3, 4, 6}
 result = (a & b) | (b & c) | (a & c)
 result = result - (a & b & c)
 print(result)
+
+

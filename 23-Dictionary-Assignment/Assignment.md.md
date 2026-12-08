@@ -285,6 +285,14 @@ Ravi 95
 **Your output:**
 
 ```python 
+students = {'Asha': 82, 'Ravi': 95, 'Mina': 88}
+max = 0
+name = ""
+for i in students:
+    if students[i] > max:
+        max = students[i]
+        name = i
+print(name, max)
 
 =>
 
@@ -309,11 +317,12 @@ Science
 **Your output:**
 
 ```python 
-
+students = {'Asha': {'Math': 90, 'Science': 85},'Ravi': {'Math': 78, 'Science': 92}}
+print(students["Ravi"]["Science"])
 
 =>
 
- 
+92
 
  ```
 
@@ -332,11 +341,15 @@ Science
 **Your output:**
 
 ```python 
-
+students = {'Asha': 101,'Ravi': 102,'Mina': 103}
+m = {}
+for name, id in students.items():
+    m[id] = name
+print(m)
 
 =>
 
- 
+{101: 'Asha', 102: 'Ravi', 103: 'Mina'}
 
  ```
 
@@ -357,11 +370,16 @@ juice
 **Your output:**
 
 ```python 
-
+products = {'tea': 40, 'coffee': 80, 'juice': 60, 'water': 20}
+min = 60
+for i in products:
+    if products[i] >= min:
+        print(i)
 
 =>
 
- 
+coffee
+juice
 
  ```
 

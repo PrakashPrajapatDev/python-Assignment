@@ -178,11 +178,12 @@ Unknown
 **Your output:**
 
 ```python 
-
+data = {'name': 'Arun', 'age': 20}
+print(data.get("city", 'Unknown'))
 
 =>
 
- 
+Unknown
 
  ```
 
@@ -201,11 +202,15 @@ Unknown
 **Your output:**
 
 ```python 
-
+sum=0
+p = {"book":120, "pen":15, "bag":500}
+for value in p.values():
+    sum+=value
+print(sum)
 
 =>
 
- 
+635
 
  ```
 
@@ -225,11 +230,14 @@ Unknown
 **Your output:**
 
 ```python 
-
+a = {'a': 1, 'b': 2}
+b = {'b': 5, 'c': 3}
+a.update(b)
+print(a)
 
 =>
 
- 
+{'a': 1, 'b': 5, 'c': 3}
 
  ```
 
@@ -248,11 +256,17 @@ apple pear apple mango pear apple
 **Your output:**
 
 ```python 
+a = ["apple","pear","apple","mango","pear","apple"]
+b = a.count("apple")
+c = a.count("pear")
+d = a.count("mango")
+e = {"apple":f"{b}", "pear":f"{c}", "mango":f"{d}"}
+print(e)
 
 
 =>
 
- 
+{'apple': '3', 'pear': '2', 'mango': '1'}
 
  ```
 
@@ -272,10 +286,9 @@ Ravi 95
 
 ```python 
 
-
 =>
 
- 
+Ravi 95
 
  ```
 

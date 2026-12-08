@@ -2985,3 +2985,84 @@
 # co.pop("green")
 # print(co)
 
+# data = {'name': 'Arun', 'age': 20}
+# key = 'city'
+# print(data.get(key, 'Unknown'))
+
+
+# let = {}
+# d = dict()
+# data = dict(name="Prakash", age=18)
+# data["name"] = "Dev"
+# print(data)
+# print(data.get("age", "name=Prakash"))
+# print(let)
+# print(d)
+
+
+# p = {"name":"Dev","age":18,1:"hi"}
+# p.update({"course":["python",{"marks":92}]})
+# print(p["course"][1]["marks"])
+# print(p["course"][1])
+# print(p["course"][0])
+
+
+# p = {"name":"Dev","age":18,1:"hi",2:"h"}
+# print(p.pop("age"))
+# print(p.popitem())
+# del p["name"]
+# print(p)
+# p.clear()
+# print(p)
+
+# sum=0
+# p = {"book":120, "pen":15, "bag":500}
+# for value in p.values():
+#     sum+=value
+# print(sum)
+
+# a = {'a': 1, 'b': 2}
+# b = {'b': 5, 'c': 3}
+# a.update(b)
+# print(a)
+
+# words = "apple pear apple mango pear apple".split()
+# word_counts = {}
+# for word in words:
+#     word_counts[word] = word_counts.get(word, 0) + 1
+# print(word_counts)
+
+# scores = {"Asha": 82, "Ravi": 95, "Mina": 88}
+# top_student = max(scores, key=scores.get)
+# print(top_student, scores[top_student])
+
+# data = {'name': 'Arun', 'age': 20}
+# print(data.get("city", 'Unknown'))
+
+
+# name = "naman"
+# rev = ""
+# i = len(name) - 1
+# while i >= 0:
+#     rev = rev + name[i]
+#     i = i - 1
+
+# if name == rev:
+#     print("Palindrome")
+# else:
+#     print("Not Palindrome")
+
+
+# a = ["apple","pear","apple","mango","pear","apple"]
+# b = a.count("apple")
+# c = a.count("pear")
+# d = a.count("mango")
+# e = {"apple":f"{b}", "pear":f"c", "mango":f"{d}"}
+# print(e)
+
+
+
+s = {'Asha': 82, 'Ravi': 95, 'Mina': 88}
+for key, value in s.items():
+    print(key, value)
+    

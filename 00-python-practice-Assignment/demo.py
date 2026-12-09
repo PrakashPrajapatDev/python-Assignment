@@ -3109,13 +3109,89 @@
 #     print(f"{value}: {', '.join(m[value])}")
 
 
-s = {'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
-m = {}
-for key, value in s.items():
-    for name in value:
-        if name not in m:
-            m[name] = []
-        m[name].append(key)
-for name in m:
-    print(f"{name}: {', '.join(m[name])}")
+# s = {'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
+# m = {}
+# for key, value in s.items():
+#     for name in value:
+#         if name not in m:
+#             m[name] = []
+#         m[name].append(key)
+# for name in m:
+#     print(f"{name}: {', '.join(m[name])}")
 
+# n = int(input("Enter Your Number => "))
+# sum = 0
+# for i in range(n+1):
+#     sum = sum + i
+# print(sum)
+
+# n = int(input("Enter Your Number => "))
+# for i in range(1, n+1):
+#     print(n, "*", i, "=>", n*i)
+
+# n = int(input("Enter Your Number => "))
+# sum = 1
+# for i in range(1, n+1):
+#     sum = sum * i
+# print(sum)
+
+# a = [10, 50, 20, 80, 30]
+# l = a[0]
+# for i in a:
+#     if i > l:
+#         l = i
+# print("L => ", l)
+
+# name = "Dev Prakash"
+# r = ""
+# for i in name:
+#     r = i + r
+# print(r)
+
+# name = "Kamdhenu Nagaur Dev Prakash"
+# n = input("Enter Your String => ")
+# c = 0
+# for i in n:
+#     if i in "aeiou":
+#         c += 1
+# print("The Total => ",c)
+
+# n = int(input("Enter Your Number => "))
+# c = 0
+# for i in range(1, n+1):
+#     if n % i == 0:
+#         c += 1
+# if c == 2:
+#     print("Prime Number")
+# else:
+#     print("Not Prime Number")
+
+# def digit(nu):
+#     if nu < 10:
+#         return nu
+#     return digit(nu // 10)
+# print(digit(5837))  
+
+# add = lambda a: a ** a
+# print(add(3))
+
+# def Number(n):
+#     c = 0
+#     for i in range(1, n+1):
+#         if n % i == 0:
+#             c += 1
+#     if c == 2:
+#         print("Prime Number")
+#     else:
+#         print("Not Prime Number")
+# Number(7)
+
+# for i in range(1,6):
+#     for j in range(i):
+#         print("*", end=" ")
+#     print()
+
+for i in range(1, 6):
+    for j in range(1, i+1):
+        print(j, end=" ")
+    print()

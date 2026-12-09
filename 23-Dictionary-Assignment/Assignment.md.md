@@ -285,12 +285,12 @@ Ravi 95
 **Your output:**
 
 ```python 
-students = {'Asha': 82, 'Ravi': 95, 'Mina': 88}
+s = {'Asha': 82, 'Ravi': 95, 'Mina': 88}
 max = 0
 name = ""
-for i in students:
-    if students[i] > max:
-        max = students[i]
+for i in s:
+    if s[i] > max:
+        max = s[i]
         name = i
 print(name, max)
 

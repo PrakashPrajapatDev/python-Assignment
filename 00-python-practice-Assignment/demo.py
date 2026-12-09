@@ -3080,6 +3080,7 @@ for name, id in students.items():
     m[id] = name
 print(m)
 
+
 products = {'tea': 40, 'coffee': 80, 'juice': 60, 'water': 20}
 min = 60
 for i in products:

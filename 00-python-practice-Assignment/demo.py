@@ -3086,3 +3086,36 @@
 # for i in products:
 #     if products[i] >= min:
 #         print(i)
+
+# n = int(input("Enter number => "))
+# count = 0
+# for i in range(1, n + 1):
+#     if n % i == 0:
+#         count = count + 1
+# if count == 2:
+#     print("Prime Number")
+# else:
+#     print("Not Prime Number")
+
+
+# s = {'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
+# m = {}
+# for key, value in s.items():
+#     for value in value:
+#         if value not in m:
+#             m[value] = []
+#         m[value].append(key)
+# for value in sorted(m):
+#     print(f"{value}: {', '.join(m[value])}")
+
+
+s = {'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
+m = {}
+for key, value in s.items():
+    for name in value:
+        if name not in m:
+            m[name] = []
+        m[name].append(key)
+for name in m:
+    print(f"{name}: {', '.join(m[name])}")
+

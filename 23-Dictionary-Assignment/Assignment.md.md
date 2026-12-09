@@ -370,10 +370,10 @@ juice
 **Your output:**
 
 ```python 
-products = {'tea': 40, 'coffee': 80, 'juice': 60, 'water': 20}
+p = {'tea': 40, 'coffee': 80, 'juice': 60, 'water': 20}
 min = 60
-for i in products:
-    if products[i] >= min:
+for i in p:
+    if p[i] >= min:
         print(i)
 
 =>

@@ -408,7 +408,7 @@ for key, value in s.items():
             m[name] = []
         m[name].append(key)
 for key, value in sorted(m.items()):
-     print(f"{name}: {', '.join(value)}")
+    print(f"{name}: {', '.join(value)}")
 
 =>
 

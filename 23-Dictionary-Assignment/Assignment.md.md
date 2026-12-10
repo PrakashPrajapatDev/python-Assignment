@@ -263,6 +263,12 @@ d = a.count("mango")
 e = {"apple":f"{b}", "pear":f"{c}", "mango":f"{d}"}
 print(e)
 
+words = input("Enter ").split()
+count = {}
+for word in words:
+    count[word] = count.get(word, 0) + 1
+print(count)
+
 
 =>
 

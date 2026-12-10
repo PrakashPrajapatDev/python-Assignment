@@ -3109,17 +3109,17 @@
 #     print(f"{value}: {', '.join(m[value])}")
 
 
-# s = {'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
-# m = {}
-# for key, value in s.items():
-#     for name in value:
-#         if name not in m:
-#             m[name] = []
-#         m[name].append(key)
-# for name in m:
-#     print(f"{name}: {', '.join(m[name])}")
+s = {'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
+m = {}
+for key, value in s.items():
+    for name in value:
+        if name not in m:
+            m[name] = []
+        m[name].append(key)
+for key, value in sorted(m.items()):
+     print(f"{name}: {', '.join(value)}")
 
-# n = int(input("Enter Your Number => "))
+# n = int(input("Enter Your Number => ")) 
 # sum = 0
 # for i in range(n+1):
 #     sum = sum + i
@@ -3191,7 +3191,7 @@
 #         print("*", end=" ")
 #     print()
 
-for i in range(1, 6):
-    for j in range(1, i+1):
-        print(j, end=" ")
-    print()
+# for i in range(1, 6):
+#     for j in range(1, i+1):
+#         print(j, end=" ")
+#     print()

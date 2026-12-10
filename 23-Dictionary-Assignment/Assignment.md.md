@@ -400,10 +400,20 @@ Ravi: Sales, Tech
 **Your output:**
 
 ```python 
-
+s = {'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']}
+m = {}
+for key, value in s.items():
+    for name in value:
+        if name not in m:
+            m[name] = []
+        m[name].append(key)
+for key, value in sorted(m.items()):
+     print(f"{name}: {', '.join(value)}")
 
 =>
 
- 
+Ravi: Sales
+Ravi: Tech
+Ravi: Sales, Tech
 
  ```

@@ -3116,7 +3116,7 @@ for key, value in s.items():
         if name not in m:
             m[name] = []
         m[name].append(key)
-for key, value in sorted(m.items()):
+for name, value in sorted(m.items()):
      print(f"{name}: {', '.join(value)}")
 
 # n = int(input("Enter Your Number => ")) 

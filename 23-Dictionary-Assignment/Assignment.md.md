@@ -407,13 +407,13 @@ for key, value in s.items():
         if name not in m:
             m[name] = []
         m[name].append(key)
-for key, value in sorted(m.items()):
-    print(f"{name}: {', '.join(value)}")
+for name, value in sorted(m.items()):
+     print(f"{name}: {', '.join(value)}")
 
 =>
 
-Ravi: Sales
-Ravi: Tech
+Asha: Sales
+Mina: Tech
 Ravi: Sales, Tech
 
  ```

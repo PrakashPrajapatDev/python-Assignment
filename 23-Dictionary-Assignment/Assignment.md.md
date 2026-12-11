@@ -229,7 +229,7 @@ print(sum)
 
 **Your output:**
 
-```python 
+```python   0.
 a = {'a': 1, 'b': 2}
 b = {'b': 5, 'c': 3}
 a.update(b)
@@ -254,7 +254,7 @@ apple pear apple mango pear apple
 ```
 
 **Your output:**
-
+    
 ```python 
 a = ["apple","pear","apple","mango","pear","apple"]
 b = a.count("apple")
@@ -262,6 +262,7 @@ c = a.count("pear")
 d = a.count("mango")
 e = {"apple":f"{b}", "pear":f"{c}", "mango":f"{d}"}
 print(e)
+
 
 words = input("Enter ").split()
 count = {}

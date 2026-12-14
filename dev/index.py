@@ -1,19 +1,20 @@
 
 with open("out.txt", "r", encoding="utf-8") as file:
-    result = ""
+    total = 0
+    count = 0
 
     for line in file:
         text = line.strip()
 
         if text != "":
-            name, mark = text.split()
-            mark = int(mark)
+            total += int(text)
+            count += 1
 
-            if mark >= 40:
-                result += name + " Pass\n"
-            else:
-                result += name + " Fail\n"
+with open("report.txt", "w", encoding="utf-8") as file:
+    if count > 0:
+        file.write("Total: " + str(total) + "\n")
+        file.write("Average: " + str(total / count) + "\n")
+    else:
+        file.write("No marks available\n")
 
-with open("result.txt", "w", encoding="utf-8") as file:
-    file.write(result)
 

@@ -1,3 +1,3 @@
-file = open("out.txt", "a", encoding="utf-8")
-print(file.write("\namit"))
-file.close()
+file = open("out.txt", "r", encoding="utf-8")
+lines = file.readlines()
+print("Total lines => ", len(lines))

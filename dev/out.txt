@@ -1,2 +1,6 @@
-Python is fun
-I love coding
+10
+7
+4
+9
+0
+-3

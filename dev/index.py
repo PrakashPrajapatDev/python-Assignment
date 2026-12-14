@@ -1,4 +1,3 @@
 file = open("out.txt", "r", encoding="utf-8")
-print(file.readline().strip())
-print(file.readline().strip())
+print(file.readlines())
 file.close()

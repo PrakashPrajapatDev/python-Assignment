@@ -1,2 +1,3 @@
-Hello Students
-Welcome to Python
+Python
+Git
+Mathematics

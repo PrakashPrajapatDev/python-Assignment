@@ -1,5 +1,3 @@
-Python
+Learning Python
 
-Git
-   
-HTML
+File handling is useful

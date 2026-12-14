@@ -1,20 +1,10 @@
 
 with open("out.txt", "r", encoding="utf-8") as file:
-    total = 0
-    count = 0
+    data = file.read()
 
-    for line in file:
-        text = line.strip()
+with open("destination.txt", "w", encoding="utf-8") as file:
+    file.write(data)
 
-        if text != "":
-            total += int(text)
-            count += 1
-
-with open("report.txt", "w", encoding="utf-8") as file:
-    if count > 0:
-        file.write("Total: " + str(total) + "\n")
-        file.write("Average: " + str(total / count) + "\n")
-    else:
-        file.write("No marks available\n")
-
+print(data)
+file.close()
 

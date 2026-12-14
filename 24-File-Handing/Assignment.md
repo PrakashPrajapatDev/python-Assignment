@@ -14,6 +14,18 @@ Create `students.txt` using write mode. Write the given name into the file and c
 Rahul
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
+
 ### 2. Read an Entire File
 
 Open `message.txt` in read mode, display its entire content using `read()`, and close the file.
@@ -31,6 +43,18 @@ Welcome to Python
 Hello Students
 Welcome to Python
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 
 ### 3. Read the First Two Lines
 
@@ -51,6 +75,18 @@ Python
 Git
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
+
 ### 4. Read All Lines as a List
 
 Use `readlines()` to read `colors.txt` and print the resulting list. Assume every input line ends with a newline.
@@ -68,6 +104,18 @@ Blue
 ``` python
 ['Red\n', 'Green\n', 'Blue\n']
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 
 ### 5. Append a New Student
 
@@ -90,6 +138,18 @@ Priya
 Amit
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
+
 ## Intermediate
 
 ### 6. Count Lines in a File
@@ -110,6 +170,18 @@ Files store data
 Total lines: 3
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
+
 ### 7. Count Words in a File
 
 Count all whitespace-separated words in `story.txt`. Ignore extra spaces and blank lines.
@@ -126,6 +198,18 @@ I love coding
 ``` text
 Total words: 6
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 
 ### 8. Calculate Total and Average Marks
 
@@ -145,6 +229,18 @@ Read integer marks from `marks.txt`, one per line. Ignore blank lines. Display t
 Total: 240
 Average: 80.0
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 
 ### 9. Copy File Contents
 
@@ -166,6 +262,18 @@ Learning Python
 File handling is useful
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
+
 ### 10. Read a File Outside the Current Directory
 
 Assume the current working directory is `project/files` and `marks.txt` is inside `project/data`. Read and display the file using a relative path. The folders and file already exist.
@@ -183,6 +291,18 @@ Assume the current working directory is `project/files` and `marks.txt` is insid
 85
 95
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 
 ## Challenging
 
@@ -217,6 +337,18 @@ Read integers from `numbers.txt`, one per line. Write even numbers to `even.txt`
 -3
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
+
 ### 12. Remove Blank Lines
 
 Read `raw.txt` and create `clean.txt` containing only non-blank lines. Treat lines containing only spaces as blank. Preserve the order and text of the remaining lines.
@@ -239,6 +371,18 @@ Git
 HTML
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
+
 ### 13. Search for a Word
 
 Read `message.txt` and count how many times the given word appears as a complete whitespace-separated word, ignoring letter case. Assume the input contains no punctuation.
@@ -258,6 +402,18 @@ Python programming
 ``` text
 Occurrences: 3
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
 
 ### 14. Generate a Student Result Report
 
@@ -281,6 +437,18 @@ Amit Pass
 Neha Pass
 ```
 
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
+
 ### 15. Append Without Joining Lines
 
 Append a new message to `diary.txt` without overwriting existing content. If the existing file is non-empty and its last line does not end with a newline, insert a newline before the new message. If the file is empty or missing, write the message without a leading blank line. Use reading and appending modes; for the missing-file case, you may first open and close the file in append mode to create it.
@@ -299,3 +467,16 @@ Day 1: Learned Python
 Day 1: Learned Python
 Day 2: Learned file handling
 ```
+
+**Your output:**
+
+```python 
+
+
+=>
+
+
+
+ ```
+
+ 

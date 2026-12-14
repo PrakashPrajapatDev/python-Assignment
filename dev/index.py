@@ -1,12 +1,13 @@
 
 with open("out.txt", "r", encoding="utf-8") as file:
-    clean = ""
+    count = 0
+    t = "python"
 
     for line in file:
-        text = line.strip()
+        words = line.lower().split()
 
-        if text != "":
-            clean += text + "\n"
+        for word in words:
+            if word == t:
+                count += 1
 
-with open("clean.txt", "w", encoding="utf-8") as file:
-    file.write(clean)
+print("Occurrences => ", count)

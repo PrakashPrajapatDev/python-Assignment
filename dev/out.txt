@@ -1,5 +1,3 @@
-Python
-
-Git
-   
-HTML
+Python is fun
+python is useful
+Python programming

@@ -18,10 +18,19 @@ Rahul
 
 ```python 
 
+index.py
+
+file = open("students.txt", "r", encoding="utf-8")
+print(file.read())
+file.close()
+
+students.txt
+
+Rahul
 
 =>
 
-
+Rahul
 
  ```
 
@@ -48,10 +57,21 @@ Welcome to Python
 
 ```python 
 
+index.py
+
+file = open("message.txt", "r", encoding="utf-8")
+print(file.read())
+file.close()
+
+message.txt
+
+Hello Students
+Welcome to Python
 
 =>
 
-
+Hello Students
+Welcome to Python
 
  ```
 
@@ -79,10 +99,23 @@ Git
 
 ```python 
 
+index.py
+
+file = open("subjects.txt", "r", encoding="utf-8")
+print(file.readline().strip())
+print(file.readline().strip())
+file.close()
+
+subjects.txt
+
+Python
+Git
+Mathematics
 
 =>
 
-
+Python
+Git
 
  ```
 
@@ -109,10 +142,21 @@ Blue
 
 ```python 
 
+index.py
+
+file = open("colors.txt", "r", encoding="utf-8")
+print(file.readlines())
+file.close()
+
+colors.txt
+
+Red
+Green
+Blue
 
 =>
 
-
+['Red\n', 'Green\n', 'Blue\n']
 
  ```
 
@@ -142,10 +186,22 @@ Amit
 
 ```python 
 
+index.py 
+
+file = open("students.txt", "a", encoding="utf-8")
+print(file.write("\namit"))
+file.close()
+
+students.txt
+
+Rahul
+Priya
 
 =>
 
-
+Rahul
+Priya
+Amit
 
  ```
 
@@ -479,4 +535,3 @@ Day 2: Learned file handling
 
  ```
 
- 

@@ -1,13 +1,19 @@
 
 with open("out.txt", "r", encoding="utf-8") as file:
-    count = 0
-    t = "python"
+    result = ""
 
     for line in file:
-        words = line.lower().split()
+        text = line.strip()
 
-        for word in words:
-            if word == t:
-                count += 1
+        if text != "":
+            name, mark = text.split()
+            mark = int(mark)
 
-print("Occurrences => ", count)
+            if mark >= 40:
+                result += name + " Pass\n"
+            else:
+                result += name + " Fail\n"
+
+with open("result.txt", "w", encoding="utf-8") as file:
+    file.write(result)
+

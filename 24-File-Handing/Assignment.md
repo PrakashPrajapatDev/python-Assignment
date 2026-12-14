@@ -20,9 +20,9 @@ Rahul
 
 index.py
 
-file = open("students.txt", "r", encoding="utf-8")
 print(file.read())
-file.close()
+file.close()file = open("students.txt", "r", encoding="utf-8")
+
 
 students.txt
 
@@ -230,10 +230,22 @@ Total lines: 3
 
 ```python 
 
+index.py
+
+file = open("notew.txt", "r", encoding="utf-8")
+lines = file.readlines()
+print("Total lines => ", len(lines))
+file.close()
+
+notes.txt
+
+Python is easy
+
+Files store data
 
 =>
 
-
+Total lines =>  3
 
  ```
 
@@ -259,10 +271,22 @@ Total words: 6
 
 ```python 
 
+index.py
+
+file = open("story.txt", "r", encoding="utf-8")
+data = file.read()
+words = data.split()
+print("Total words => ", len(words))
+file.close()
+
+story.txt
+
+Python is fun
+I love coding
 
 =>
 
-
+Total words =>  6
 
  ```
 
@@ -290,10 +314,39 @@ Average: 80.0
 
 ```python 
 
+index.py
+
+with open("out.txt", "r", encoding="utf-8") as file:
+    total = 0
+    count = 0
+
+    for line in file:
+        text = line.strip()
+
+        if text != "":
+            total += int(text)
+            count += 1
+
+with open("report.txt", "w", encoding="utf-8") as file:
+    if count > 0:
+        file.write("Total => " + str(total) + "\n")
+        file.write("Average => " + str(total / count) + "\n")
+    else:
+        file.write("No marks available\n")
+
+
+marks.txt
+
+70
+80
+90
 
 =>
 
+report.txt
 
+Total => 240
+Average => 80.0
 
  ```
 
@@ -322,10 +375,31 @@ File handling is useful
 
 ```python 
 
+index.py
+
+with open("out.txt", "r", encoding="utf-8") as file:
+    data = file.read()
+
+with open("destination.txt", "w", encoding="utf-8") as file:
+    file.write(data)
+
+print(data)
+file.close()
+
+
+source.txt
+
+Learning Python
+
+File handling is useful
 
 =>
 
+destination.txt
 
+Learning Python
+
+File handling is useful
 
  ```
 
@@ -397,10 +471,53 @@ Read integers from `numbers.txt`, one per line. Write even numbers to `even.txt`
 
 ```python 
 
+index.py
+
+
+with open("out.txt", "r", encoding="utf-8") as file:
+    even = ""
+    odd = ""
+
+    for line in file:
+        text = line.strip()
+
+        if text != "":
+            num = int(text)
+
+            if num % 2 == 0:
+                even += str(num) + "\n"
+            else:
+                odd += str(num) + "\n"
+
+with open("even.txt", "w", encoding="utf-8") as file:
+    file.write(even)
+
+with open("odd.txt", "w", encoding="utf-8") as file:
+    file.write(odd)
+
+
+numbers.txt
+
+10
+7
+4
+9
+0
+-3
 
 =>
 
+even.txt
 
+10
+4
+0
+
+odd.txt
+
+7
+9
+-3
 
  ```
 
@@ -431,10 +548,36 @@ HTML
 
 ```python 
 
+index.py
+
+with open("out.txt", "r", encoding="utf-8") as file:
+    clean = ""
+
+    for line in file:
+        text = line.strip()
+
+        if text != "":
+            clean += text + "\n"
+
+with open("clean.txt", "w", encoding="utf-8") as file:
+    file.write(clean)
+
+
+raw.txt
+
+Python
+
+Git
+   
+HTML
 
 =>
 
+clean.txt
 
+Python
+Git
+HTML
 
  ```
 
@@ -463,10 +606,31 @@ Occurrences: 3
 
 ```python 
 
+index.py
+
+with open("out.txt", "r", encoding="utf-8") as file:
+    count = 0
+    t = "python"
+
+    for line in file:
+        words = line.lower().split()
+
+        for word in words:
+            if word == t:
+                count += 1
+
+print("Occurrences => ", count)
+
+
+message.txt
+
+Python is fun
+python is useful
+Python programming
 
 =>
 
-
+Occurrences =>  3
 
  ```
 
@@ -497,10 +661,43 @@ Neha Pass
 
 ```python 
 
+index.py
+
+
+with open("out.txt", "r", encoding="utf-8") as file:
+    result = ""
+
+    for line in file:
+        text = line.strip()
+
+        if text != "":
+            name, mark = text.split()
+            mark = int(mark)
+
+            if mark >= 40:
+                result += name + " Pass\n"
+            else:
+                result += name + " Fail\n"
+
+with open("result.txt", "w", encoding="utf-8") as file:
+    file.write(result)
+
+
+marks.txt
+
+Rahul 85
+Priya 39
+Amit 40
+Neha 92
 
 =>
 
+result.txt
 
+Rahul Pass
+Priya Fail
+Amit Pass
+Neha Pass
 
  ```
 
